@@ -15,11 +15,11 @@ Home-Lab
 	-deploy useful applications
 ## hardware
 	-currently im running a 2 computer set up, the server computer however is a used optiplex i got for like 60 bucks
-	|Component		|Specs						|
-	| CPU			| Intel Core I5-6500  |
-	| RAM			| 16 GB DDR4					|
-	| Storage		| 512 GB SATA SSD		|
-	| Manufacturer	| Dell					|
+	|Component		|Specs					|
+	| CPU			| Intel Core I5-6500                    |
+        | RAM			| 16 GB DDR4				|
+	| Storage		| 512 GB SATA SSD		        |
+	| Manufacturer	        | Dell					|
 
 ## Current Environment 
 	- Dell Optiplex Server
