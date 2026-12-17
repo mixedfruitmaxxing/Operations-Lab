@@ -28,13 +28,13 @@ Home-Lab
 		-Static IP Configuration
 	- Laptop
 		-Windows 11
-	  -Kali Linux Live Bootable USB Drive
+	  	-Kali Linux Live Bootable USB Drive
     -Tailscale
 
 
 ## My Roadmap
 
-##      Phase 1:
+## Phase 1:
 
 	[x]	- Hypervisor installation	
 	[x]	- Network configuration
