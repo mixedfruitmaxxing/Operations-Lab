@@ -46,21 +46,35 @@ Currently, I'm running a two-computer setup. The server is a used Dell OptiPlex 
 - [x] Remote access
 - [ ] Virtual machine provisioning
 
-### Phase 2 - Systems Administration
+
+### Phase 2 - Network Deployment Infrastructure
+
+- [ ] Provision Ubuntu Server VM
+- [ ] Create isolated virtual network
+- [ ] Configure DHCP server
+- [ ] Configure TFTP server
+- [ ] Deploy iPXE bootloader
+- [ ] Configure HTTP server
+- [ ] Network boot an empty virtual machine
+- [ ] Install an operating system over the network
+- [ ] Document and troubleshoot failures
+- [ ] Automate operating system installation
+
+### Phase 3 - Systems Administration
 
 - [ ] Windows Server deployment
 - [ ] Active Directory
 - [ ] Linux server administration
 - [ ] User and permission management
 
-### Phase 3 - Technical Demonstrations
+### Phase 4 - Technical Demonstrations
 
 - [ ] Account access troubleshooting
 - [ ] Endpoint diagnostics
 - [ ] Network troubleshooting
 - [ ] Application support
 
-### Phase 4 - Security and Automation
+### Phase 5 - Security and Automation
 
 - [ ] System hardening
 - [ ] Centralized logging and monitoring
