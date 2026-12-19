@@ -9,7 +9,7 @@ As this was my first time even turning on this computer, I needed to verify what
 ## Implementation
 
 <details>
-<summary>Implementation Details</summary>
+<summary>Full List Of Implementation Details</summary>
 
 For this server, I chose Proxmox VE.
 
@@ -24,9 +24,11 @@ Before anything, I inspected the BIOS and prepared the computer for the new OS.
 - [x] Verify hardware
 - [x] Turn on virtualization support
   - [x] Intel Virtualization Technology
+  Basically, Intel VTx allows multiple os's to run on your cpu while retaining control over the physical machine. this allows you to to also assign more cpu cores than you actually have.
   - [x] VT for Direct I/O
+  Known as "Virtualization Technology for Directed I/O",  allows devices to be assigned direclty to vms,  like gpus or network adapters, by restricting access to memory via the IOMMU (Input-Output Memory Managment Unit)
 
-  Basically, Intel VT allows these allow your CPU to act like multiple individual CPUs, which is required for hypervisors like Proxmox.
+
 
 - [x] Confirm SSD supported
 
