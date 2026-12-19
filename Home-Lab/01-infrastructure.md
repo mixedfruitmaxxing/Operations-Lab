@@ -8,14 +8,15 @@ As this was my first time even turning on this computer, I needed to verify what
 
 ## Implementation
 
-<details>
-<summary>Full List Of Implementation Details</summary>
 
 For this server, I chose Proxmox VE.
 
 The reason I chose Proxmox is because it allows me to run/manage multiple OSs on a single machine with an integrated UI.
 
 The alternative was TrueNAS, but I decided I wanted to go with the hypervisor-first platform over the storage for the sake of the VMs.
+
+<details>
+<summary>Full List Of Implementation Details</summary>
 
 ### Hardware Review
 
