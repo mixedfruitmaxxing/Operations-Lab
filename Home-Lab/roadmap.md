@@ -44,7 +44,7 @@ Currently, I'm running a two-computer setup. The server is a used Dell OptiPlex 
 - [x] Hypervisor installation
 - [x] Network configuration
 - [x] Remote access
-- [ ] Virtual machine provisioning
+- [x] Virtual machine provisioning
 
 ### Phase 2 - Systems Administration
 
